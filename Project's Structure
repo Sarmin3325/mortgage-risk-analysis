@@ -1,0 +1,19 @@
+mortgage-risk-analysis/
+│
+├── data/                       # (Empty or with README only — don’t upload big files)
+│   └── README.md               # Explains data source
+│
+├── notebooks/                  # Jupyter notebooks
+│   ├── 01_EDA.ipynb            # Exploratory Data Analysis
+│   └── 02_Modeling.ipynb       # Machine Learning Model
+│
+├── scripts/                    # Python functions or helpers
+│   └── utils.py                # For loading data, preprocessing
+│
+├── results/                    # Charts, model metrics, etc.
+│   └── confusion_matrix.png    
+│
+├── .gitignore                  # To ignore files like .env or large data
+├── README.md                   # Project overview
+├── requirements.txt            # Required libraries
+└── LICENSE (optional)
